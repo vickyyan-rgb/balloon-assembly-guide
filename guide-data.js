@@ -22,9 +22,11 @@ const inventory=[
  ['桌面工具','USB-C 数据线、Arduino IDE、万用表','电烙铁、焊锡、剥线钳、热缩管和绝缘细线','小螺丝刀、卡尺或直尺、两只零件盘']
 ];
 const downloads=[
+ ['最新 · 声舱 P01 左壳','临时方案，后续按新电路修改 · 约 22 × 44 × 49.6 mm','downloads/balloon-shell-2026-12-13/P01-Left-Shell.stl'],
+ ['最新 · 声舱 P02 右壳（带定位片）','临时方案，后续按新电路修改 · 约 23.5 × 44 × 49.6 mm','downloads/balloon-shell-2026-12-13/P02-Right-Shell-Locating-Tabs.stl'],
  ['腕带点动程序','WristBench.ino · Feather ESP32 V2','downloads/WristBench.ino'],
  ['气球灯声程序','BalloonBench.ino · XIAO ESP32-S3','downloads/BalloonBench.ino'],
  ['腕带 V8 打印包','3 个 STL 与齐平底穿剖面图','downloads/Wristband-V8-STL.zip'],
- ['吊舱打印包','P01 出声外壳、P02 三层抽屉及装配图','downloads/Balloon-Pod-STL.zip'],
- ['单独下载出声外壳','35.8 × 25 × 31.8 mm 整机包络','downloads/P01-Acoustic-Sleeve.stl']
+ ['吊舱打印包（旧版）','P01 出声外壳、P02 三层抽屉及装配图','downloads/Balloon-Pod-STL.zip'],
+ ['单独下载出声外壳（旧版）','35.8 × 25 × 31.8 mm 整机包络','downloads/P01-Acoustic-Sleeve.stl']
 ];

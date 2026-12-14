@@ -16,13 +16,14 @@
 
 | 下载 | 用途 |
 | --- | --- |
+| **最新 · 气球声舱左右壳（2026-12-13 临时版）**：[P01 左壳 STL](downloads/balloon-shell-2026-12-13/P01-Left-Shell.stl) · [P02 右壳（带定位片）STL](downloads/balloon-shell-2026-12-13/P02-Right-Shell-Locating-Tabs.stl) | 连接气球的声舱新外壳，左右两半。⚠️ 这只是临时方案，之后会根据新的电路方案再修改 |
 | **[最新 · 圆石腕盒长柄按钮版：接线、零件清单与装配说明](downloads/wrist-pebble-button/README.md)** · [下载 9 个 STL](downloads/Wrist-Pebble-Button-19p05-STL.zip) | Ø32 mm 大按帽 + 19.05 mm 长柄轻触开关，两种开关托架（06A/06B） |
 | **[WristButtonTest.ino](downloads/WristButtonTest/WristButtonTest.ino)** | 最新按钮版测试固件：每按一次，电机 40% PWM 升起方向转 0.5 秒 |
 | **[WithBalloonTest.ino](downloads/WithBalloonTest/WithBalloonTest.ino)** | 按一次按钮：全速顺时针 15 秒 → 停 8 秒 → 全速逆时针 15 秒收回，接线同上 |
 | [N20 圆石腕盒实物试打印包](downloads/N20-Wrist-Print.zip) · [装配说明与独立 STL](downloads/n20-wrist-print/) | 上下壳、齐平底板、设备机架和 D 轴卷筒，共五件 |
 | [圆石腕盒外形模型](downloads/wrist-pebble-form/) · [下载三件 STL](downloads/Wrist-Pebble-Form-STL.zip) | 约 91 × 65 × 55 mm，用于观察佩戴比例、中段合盖和底部穿带 |
 | [腕盒 V8 打印包](downloads/Wristband-V8-STL.zip) | 一体主壳、齐平底板、侧检修盖和装配图 |
-| [紧凑声舱打印包](downloads/Balloon-Pod-STL.zip) | 出声外壳、三层抽屉和装配图 |
+| [紧凑声舱打印包（旧版）](downloads/Balloon-Pod-STL.zip) | 出声外壳、三层抽屉和装配图 |
 | [WristBench.ino](downloads/WristBench.ino) | 测试腕带按钮、短时电机点动和无线呼叫 |
 | [BalloonBench.ino](downloads/BalloonBench.ino) | 测试灯环、提示音和无线接收 |
 
