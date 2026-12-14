@@ -3,7 +3,7 @@
 这是目前最新的腕带版本：圆石外形腕盒 + 盖面 Ø32 mm 大按帽，按帽下面压一颗 **总高 19.05 mm（3/4 英寸）的长柄轻触开关**。配套测试固件是 [WristButtonTest.ino](../WristButtonTest/WristButtonTest.ino)：每按一次按钮，N20 电机以 40% PWM 朝「升起」方向转 0.5 秒。
 
 - **下载整包：** [Wrist-Pebble-Button-19p05-STL.zip](../Wrist-Pebble-Button-19p05-STL.zip)（9 个 STL + 装配图）
-- **固件：** [downloads/WristButtonTest/WristButtonTest.ino](../WristButtonTest/WristButtonTest.ino)
+- **固件：** [WristButtonTest.ino](../WristButtonTest/WristButtonTest.ino)（短点动测试）· [WithBalloonTest.ino](../WithBalloonTest/WithBalloonTest.ino)（全速放 15 秒 → 停 8 秒 → 收 15 秒）
 
 ![装配图](assembly.png)
 
@@ -108,7 +108,23 @@
 | 运行期间再按 | 忽略，等这次 0.5 秒结束后才接受下一次 |
 | 上电时 | 两路输出都为 LOW，电机静止；上电时按住按钮不会触发 |
 
-这个固件只测按钮 → 电机，不含无线呼叫气球、反转或 Wi-Fi 遥控网页。需要那些功能请用 [WristBench.ino](../WristBench.ino) 或 [BalloonMotorRemote](../../motor-control/README.md)，它们的接线完全相同。
+### WithBalloonTest.ino（升起 → 停留 → 收回）
+
+[WithBalloonTest.ino](../WithBalloonTest/WithBalloonTest.ino) 是在 WristButtonTest 基础上改的版本，**接线完全相同**，烧录方法同上（打开 `downloads/WithBalloonTest/WithBalloonTest.ino`）。
+
+| 阶段 | 动作 | 时长 |
+| --- | --- | --- |
+| 按一次按钮 | 电机 **100% 全速顺时针**（`in1` HIGH，与「升起」同向） | 15 秒 |
+| 停留 | 电机停止 | 8 秒 |
+| 收回 | 电机 **100% 全速逆时针**（`in2` HIGH） | 15 秒 |
+| 结束 | 电机停止，等待下一次按下 | — |
+
+- 整个 38 秒流程中再按按钮会被忽略，流程结束后才接受下一次按下。
+- 顺时针按从电机输出轴端看。方向反了：断电后交换 AOUT1/AOUT2。
+- 全速时 N20（标称 3 V）由单节锂电直接驱动，满电约 4.2 V，会比标称更快、更热。先空载跑一遍完整流程，确认电机和驱动板温度可以接受、绳长够放 15 秒，再挂气球。
+- 这个固件没有堵转检测或限位：放绳和收绳是两段固定的 15 秒，长期运行后收回位置可能和起点有偏差。
+
+这两个测试固件只测按钮 → 电机，不含无线呼叫气球或 Wi-Fi 遥控网页。需要那些功能请用 [WristBench.ino](../WristBench.ino) 或 [BalloonMotorRemote](../../motor-control/README.md)，它们的接线完全相同。
 
 ### 桌面测试
 
