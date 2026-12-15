@@ -14,9 +14,10 @@ int direction = 0;                       // -1 clockwise (up), 1 counter-clockwi
 Source source = NONE;
 uint32_t startedAt = 0, endsAt = 0, stoppedAt = 0;
 
-// Speed and time last set on the web page. The wrist button uses them too.
-// Defaults match the original button sketch: 40 % PWM for 0.5 s.
-int buttonPwm = 40, buttonMs = 500;
+// Motor always runs at full speed (100 % duty).
+// Time last set on the web page; the wrist button uses it too (default 0.5 s).
+constexpr int fullPwm = 100;
+int buttonPwm = fullPwm, buttonMs = 500;
 
 // Wrist button: 1st press turns clockwise (same polarity as before),
 // 2nd press turns counter-clockwise for the time that actually ran.
@@ -101,9 +102,9 @@ int numberArg(const char* key, int maximum) {
 }
 
 bool readSettings(int& pwm, int& ms) {
-  pwm = numberArg("speed", 100);
+  pwm = fullPwm;                         // speed is fixed at max
   ms = numberArg("ms", 25000);
-  return pwm >= 1 && ms >= 0;
+  return ms >= 0;
 }
 
 void moveMotor() {

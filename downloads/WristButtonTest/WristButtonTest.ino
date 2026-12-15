@@ -6,7 +6,7 @@
 constexpr int button = 32;
 constexpr int in1 = A1;
 constexpr int in2 = A0;
-constexpr int pwm = 102;                // 40 percent PWM
+constexpr int pwm = 255;                // full speed
 constexpr unsigned long runMs = 500;    // how long one press turns
 bool rawPressed, stablePressed;
 bool out = false;                       // true after the 1st press: next press turns back
